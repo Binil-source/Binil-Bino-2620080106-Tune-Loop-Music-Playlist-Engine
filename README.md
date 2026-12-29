@@ -1,4 +1,3 @@
-# Binil-Bino-2620080106-Tune-Loop-Music-Playlist-Engine
 TuneLoop – Music Playlist Engine
 Abstract
 TuneLoop is a Java-based music playlist management system designed to demonstrate the practical application of Data Structures and Algorithms (DSA) in music management. The system provides an interactive, menu-driven interface that allows users to add, remove, search, display and navigate songs within a playlist.
